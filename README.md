@@ -13,11 +13,11 @@
   <a href="https://github.com/seba3567?tab=repositories">
     <img src="https://img.shields.io/badge/Repositorios-Ver%20todos-18181b?style=flat-square&logo=github&logoColor=white" alt="Ver repositorios" />
   </a>
-  <a href="https://github.com/DuoucInginformatica">
-    <img src="https://img.shields.io/badge/Organización-DuoucInginformatica-18181b?style=flat-square&logo=github&logoColor=fb923c" alt="Organización" />
-  </a>
   <a href="https://github.com/seba3567?tab=followers">
     <img src="https://img.shields.io/github/followers/seba3567?label=Seguidores&style=flat-square&color=18181b&labelColor=09090b" alt="Seguidores" />
+  </a>
+  <a href="#contacto">
+    <img src="https://img.shields.io/badge/Contacto-Disponible-18181b?style=flat-square&logo=maildotru&logoColor=fb923c" alt="Contacto" />
   </a>
 </p>
 

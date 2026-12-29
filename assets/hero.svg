@@ -84,7 +84,6 @@
       </g>
     </g>
 
-    <!-- Seasonal / status badge -->
     <g transform="translate(48, 34)">
       <rect x="0" y="0" width="227" height="24" rx="4" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.36" stroke-width="1"/>
       <circle cx="13" cy="12" r="3" fill="#f59e0b">
@@ -93,16 +92,12 @@
       <text x="24" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.07em" fill="#fef3c7">AÑO NUEVO 2027 · @SEBA3567</text>
     </g>
 
-    <!-- Main heading -->
     <text x="48" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.035em" fill="url(#name-grad)">Sebastián Muñoz</text>
 
-    <!-- Accent hairline -->
     <rect x="48" y="126" width="168" height="2" rx="1" fill="url(#accent-line)"/>
 
-    <!-- Subtitle -->
     <text x="48" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#a1a1aa">Ingeniero en Informática · Backend, Datos &amp; Calidad de Software</text>
 
-    <!-- Focus chips (rectangular house style) -->
     <g transform="translate(48, 174)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#fde68a">
       <rect x="0" y="0" width="84" height="22" fill="#131620" stroke="#2c3040" stroke-width="1"/>
       <text x="42" y="14.5" text-anchor="middle" letter-spacing="0.06em">BACKEND</text>
@@ -117,7 +112,6 @@
       <text x="317" y="14.5" text-anchor="middle" letter-spacing="0.06em">MOBILE</text>
     </g>
 
-    <!-- Right-side code card -->
     <g transform="translate(618, 36)">
       <rect width="234" height="148" rx="10" fill="#0b0e15" fill-opacity="0.88" stroke="#fbbf24" stroke-opacity="0.20" stroke-width="1"/>
       <line x1="0" y1="28" x2="234" y2="28" stroke="#fbbf24" stroke-opacity="0.08" stroke-width="1"/>
@@ -132,7 +126,7 @@
         <text x="108" y="52" fill="#d4a34a">= {</text>
 
         <text x="28" y="74" fill="#a1a1aa">focus:</text>
-        <text x="74" y="74" fill="#fef3c7">"Software &amp; Data"</text>
+        <text x="74" y="74" fill="#fef3c7">&quot;Software &amp; Data&quot;</text>
         <text x="191" y="74" fill="#d4a34a">,</text>
 
         <text x="28" y="94" fill="#a1a1aa">lang:</text>
@@ -140,7 +134,7 @@
         <text x="131" y="94" fill="#d4a34a">,</text>
 
         <text x="28" y="114" fill="#a1a1aa">status:</text>
-        <text x="80" y="114" fill="#fef3c7">"Ready for 2027"</text>
+        <text x="80" y="114" fill="#fef3c7">&quot;Ready for 2027&quot;</text>
 
         <text x="16" y="134" fill="#d4a34a">};</text>
       </g>
