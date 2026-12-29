@@ -1,131 +1,127 @@
-# Sebastián · Ingeniero de Software y Datos
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Sebastián Muñoz — Ingeniero en Informática · Backend, Datos & Calidad de Software" />
+  </picture>
+</div>
+
+<br />
+
+<p align="center">
+  <!--THEME_BADGE_COLOR--><a href="https://seba3567.cl"><img src="https://img.shields.io/badge/Portafolio-seba3567.cl-f59e0b?style=flat-square&logo=safari&logoColor=white" alt="Portafolio seba3567.cl" /></a><!--/THEME_BADGE_COLOR-->
+  <a href="https://github.com/seba3567?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositorios-Ver%20todos-18181b?style=flat-square&logo=github&logoColor=white" alt="Ver repositorios" />
+  </a>
+  <a href="https://github.com/DuoucInginformatica">
+    <img src="https://img.shields.io/badge/Organización-DuoucInginformatica-18181b?style=flat-square&logo=github&logoColor=fb923c" alt="Organización" />
+  </a>
+  <a href="https://github.com/seba3567?tab=followers">
+    <img src="https://img.shields.io/github/followers/seba3567?label=Seguidores&style=flat-square&color=18181b&labelColor=09090b" alt="Seguidores" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="#sobre-mi">Sobre mí</a> ·
+  <a href="#proyectos-destacados">Proyectos</a> ·
+  <a href="#stack-por-dominio">Stack</a> ·
+  <a href="#ahora">Ahora</a> ·
+  <a href="#contacto">Contacto</a>
+</p>
+
+---
+
+## Sobre mí
+
+Ingeniero en Informática (mención **Ciencia de Datos**) radicado en Chile. Construyo **APIs y backends mantenibles**, **pipelines de análisis y BI**, y herramientas de software con foco en **calidad (QA)**, rendimiento y claridad técnica.
+
+| Área | Detalle |
+|---|---|
+| **Enfoque** | Arquitectura backend, análisis de datos / BI y aseguramiento de calidad |
+| **Experiencia** | Entornos corporativos, seguridad y retail tech |
+| **Idiomas** | Español (nativo) · Inglés (intermedio-alto) |
+
+---
+
+## Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/seba3567/seba3567.cl">seba3567.cl</a></h3>
+      <p>Portafolio personal con carga SWR cacheada en servidor, formulario de contacto seguro, i18n (ES/EN), fondo en Web Worker y pipeline estático optimizado.</p>
+      <p><code>SvelteKit</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Bun</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://seba3567.cl/apps/anticall">AntiCallCL</a></h3>
+      <p>Aplicación Android orientada a protección frente a llamadas no deseadas, con arquitectura enfocada en privacidad y procesamiento local.</p>
+      <p><code>Android</code> <code>Kotlin</code> <code>Flutter</code> <code>Privacidad</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/seba3567/proyecto-analisis-datos">proyecto-analisis-datos</a></h3>
+      <p>Pipeline de análisis y visualización de datos orientado al seguimiento de KPIs y soporte a decisiones operativas.</p>
+      <p><code>Python</code> <code>SQL</code> <code>Data Analysis</code> <code>BI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/seba3567/sistema-seguridad">sistema-seguridad</a></h3>
+      <p>Backend modular con validaciones estrictas, diseño de API confiable y énfasis en estabilidad y pruebas de calidad.</p>
+      <p><code>Django</code> <code>REST API</code> <code>QA</code> <code>Testing</code></p>
+    </td>
+  </tr>
+</table>
+
+<p align="right">
+  <a href="https://github.com/seba3567?tab=repositories"><strong>Explorar todos los repositorios →</strong></a>
+</p>
+
+---
+
+## Stack por dominio
+
+| Dominio | Tecnologías principales | Explorando / En progreso |
+|---|---|---|
+| **Backend & APIs** | TypeScript, Python, Django, REST APIs | Go, Ruby |
+| **Datos & BI** | SQL, Modelado, Análisis estadístico, Visualización | Automatización de pipelines |
+| **Mobile & Sistemas** | — | Kotlin, Dart (Flutter), Android / AOSP |
+| **Infra & Tooling** | Docker, GitHub, JavaScript, Lua | CI/CD, Performance & QA |
+
+<p align="left">
+  <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-18181b?style=flat-square&logo=django&logoColor=44B78B" alt="Django" />
+  <img src="https://img.shields.io/badge/SQL-18181b?style=flat-square&logo=postgresql&logoColor=4169E1" alt="SQL" />
+  <img src="https://img.shields.io/badge/Kotlin-18181b?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Go-18181b?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
+  <img src="https://img.shields.io/badge/Ruby-18181b?style=flat-square&logo=ruby&logoColor=CC342D" alt="Ruby" />
+  <img src="https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" />
+</p>
+
+---
+
+## Ahora
+
+- **Construyendo:** mejoras continuas en [seba3567.cl](https://seba3567.cl) y utilidades mobile/backend.
+- **Profundizando:** Go, Kotlin y arquitectura de sistemas confiables.
+- **Abierto a:** colaboraciones en backend, ingeniería de datos, automatización de reportes y mejora técnica.
+
+---
+
+## Contacto
+
+Puedes conocer más sobre mi trabajo o escribirme directamente desde el formulario de [seba3567.cl](https://seba3567.cl), o explorar mis proyectos públicos en [GitHub](https://github.com/seba3567?tab=repositories).
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=5C85DE&center=true&vCenter=true&width=700&height=65&lines=Software+Engineering;Data+Analytics+%26+BI;Backend+Architecture;Clean+Code+%2B+Business+Impact" alt="Typing SVG">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer-dark.svg" width="100%" alt="Sebastián Muñoz — seba3567.cl" />
+  </picture>
 </div>
 
 <p align="center">
-  <a href="https://github.com/seba3567?tab=repositories">
-    <img src="https://img.shields.io/badge/Ver%20Repositorios-5C85DE?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios">
-  </a>
-  <a href="https://github.com/DuoucInginformatica">
-    <img src="https://img.shields.io/badge/Organización-4A67BD?style=for-the-badge&logo=github&logoColor=white" alt="Organización">
-  </a>
-  <a href="https://github.com/seba3567">
-    <img src="https://img.shields.io/badge/Perfil-395399?style=for-the-badge&logo=github&logoColor=white" alt="Perfil">
-  </a>
-</p>
-
-<p align="center">
-  <a href="#propuesta-de-valor">Valor</a> •
-  <a href="#stack-principal">Stack</a> •
-  <a href="#proyectos-destacados">Proyectos</a> •
-  <a href="#estad%C3%ADsticas-de-github">Estadísticas</a> •
-  <a href="#colaboraci%C3%B3n">Colaboración</a>
-</p>
-
-## 🎯 Propuesta de valor
-
-Ingeniero en Informática orientado a resultados de negocio, combinando **análisis de datos**, **arquitectura backend** y **calidad de software** para convertir requerimientos en soluciones mantenibles y medibles.
-
-## 👨‍💻 Perfil profesional
-
-- Especialización: Ciencia de Datos, Backend y QA.
-- Formación: Ingeniería en Informática, mención en Ciencia de Datos.
-- Experiencia en entornos corporativos y proyectos de seguridad/retail tech.
-- Idiomas: Español (nativo) e Inglés (intermedio-alto).
-
-## ✅ Qué puedes esperar de mi trabajo
-
-- Entregables claros: documentación, código mantenible y criterios de calidad definidos.
-- Comunicación activa: avances visibles, riesgos identificados y decisiones técnicas justificadas.
-- Enfoque en impacto: priorización por valor de negocio y mejora continua basada en métricas.
-
-## 🧰 Stack principal
-
-> Perfil en crecimiento constante: base técnica amplia y especialización progresiva en desarrollo backend, mobile y analítica.
-
-| Nivel | Tecnologías |
-|---|---|
-| Intermedio (en uso activo) | TypeScript, Django, SQL, Python |
-| En progreso (foco actual) | Kotlin, Dart (Flutter), Go, Ruby |
-| Base funcional | JavaScript, Lua, APIs REST, Docker, GitHub |
-
-**Áreas de aplicación**
-- Backend: diseño de APIs, estructura de proyectos y buenas prácticas de mantenibilidad.
-- Datos: modelado, análisis estadístico y apoyo a decisiones con BI.
-- Calidad: testing, documentación técnica y mejora continua.
-
-## 🧩 Especialidades
-
-### Ciencia de Datos
-- Inteligencia de Negocios
-- Modelado y análisis de datos
-- Visualización y storytelling con datos
-- Análisis estadístico aplicado
-
-### Desarrollo de Software
-- Diseño de arquitectura backend
-- APIs robustas y mantenibles
-- Aseguramiento de calidad y testing
-- Versionado y colaboración técnica
-
-### Gestión Técnica
-- Trabajo ágil (Scrum/Kanban)
-- Levantamiento y refinamiento de requerimientos
-- Documentación técnica clara
-- Enfoque en mejora continua
-
-## 🚀 Proyectos destacados
-
-- [proyecto-analisis-datos](https://github.com/seba3567/proyecto-analisis-datos): análisis y visualización para soporte de decisiones.
-- [sistema-seguridad](https://github.com/seba3567/sistema-seguridad): backend modular con foco en confiabilidad y QA.
-- [Ver todos mis repositorios](https://github.com/seba3567?tab=repositories).
-
-### Caso 1 · Analítica de datos
-- **Problema:** dispersión de datos y baja visibilidad para toma de decisiones.
-- **Solución:** pipeline de análisis + dashboards orientados a KPIs críticos.
-- **Resultado esperado:** decisiones más rápidas y trazabilidad de métricas clave.
-
-### Caso 2 · Sistema de seguridad
-- **Problema:** necesidad de backend confiable y controlado en entorno crítico.
-- **Solución:** arquitectura modular con validaciones, API robusta y foco en QA.
-- **Resultado esperado:** mayor estabilidad operativa y menor riesgo de fallas.
-
-## 🧠 Método de trabajo
-
-```mermaid
-flowchart LR
-    A[Descubrimiento] --> B[Diseño]
-    B --> C[Implementación]
-    C --> D[Testing]
-    D --> E[Medición]
-    E --> F[Iteración]
-```
-
-## 📈 Actividad en GitHub
-
-<p align="center">
-  <a href="https://github.com/seba3567?tab=followers">
-    <img src="https://img.shields.io/github/followers/seba3567?label=Seguidores&style=for-the-badge" alt="Seguidores de GitHub">
-  </a>
-  <a href="https://github.com/seba3567?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositorios-Ver%20todos-5C85DE?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorios">
-  </a>
-  <a href="https://github.com/seba3567">
-    <img src="https://img.shields.io/badge/Perfil-GitHub-4A67BD?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de GitHub">
-  </a>
-</p>
-
-## 🤝 Colaboración
-
-Estoy abierto a colaborar en proyectos de:
-- Ingeniería de datos y automatización de reportes.
-- Backend con APIs escalables.
-- Optimización de procesos técnicos con foco en impacto de negocio.
-
-Si te interesa colaborar, puedes revisar mis repositorios o escribirme por GitHub.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer" />
+  <sub>Tema visual automático por temporada: <strong>Default</strong> · <strong>Halloween</strong> (20 oct – 2 nov) · <strong>Navidad</strong> (1 – 26 dic) · <strong>Año Nuevo</strong> (27 dic – 7 ene)</sub>
 </p>
