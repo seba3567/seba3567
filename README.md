@@ -80,6 +80,16 @@ Ingeniero en Informática (mención **Ciencia de Datos**) radicado en Chile. Con
 
 ## Stack por dominio
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" width="100%" alt="Gráfico de dominio técnico por área" />
+  </picture>
+</div>
+
+<br />
+
 | Dominio | Tecnologías principales | Explorando / En progreso |
 |---|---|---|
 | **Backend & APIs** | TypeScript, Python, Django, REST APIs | Go, Ruby |

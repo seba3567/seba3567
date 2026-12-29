@@ -13,7 +13,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs, resolveDate, resolveTheme } from './theme/resolver.mjs';
-import { buildFooterSvg, buildHeroSvg } from './theme/svg.mjs';
+import { buildFooterSvg, buildHeroSvg, buildStackSvg } from './theme/svg.mjs';
 
 const ROOT = process.cwd();
 const ASSETS_DIR = join(ROOT, 'assets');
@@ -43,9 +43,12 @@ function main() {
 	const outputs = [
 		['hero-dark.svg', buildHeroSvg(theme, 'dark')],
 		['hero-light.svg', buildHeroSvg(theme, 'light')],
+		['stack-dark.svg', buildStackSvg(theme, 'dark')],
+		['stack-light.svg', buildStackSvg(theme, 'light')],
 		['footer-dark.svg', buildFooterSvg(theme, 'dark')],
 		['footer-light.svg', buildFooterSvg(theme, 'light')],
 		['hero.svg', buildHeroSvg(theme, 'dark')],
+		['stack.svg', buildStackSvg(theme, 'dark')],
 		['footer.svg', buildFooterSvg(theme, 'dark')],
 	];
 

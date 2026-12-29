@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184" fill="none">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="900" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="100%" stop-color="#0d111a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <clipPath id="sclip">
+      <rect x="0.5" y="0.5" width="899" height="183" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#sclip)">
+    <rect width="900" height="184" fill="url(#sbg)"/>
+    <text x="28" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.09em" fill="#fef3c7">DOMINIO TÉCNICO · PERFIL DE INGENIERÍA</text>
+    <text x="872" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.06em" fill="#d4a34a">NEWYEAR</text>
+    <line x1="28" y1="40" x2="872" y2="40" stroke="#fbbf24" stroke-opacity="0.10" stroke-width="1"/>
+
+    <g>
+      <text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">Backend &amp; APIs</text>
+      <rect x="206" y="60" width="460" height="8" rx="4" fill="#131620" stroke="#2c3040" stroke-width="1"/>
+      <rect x="206" y="60" width="405" height="8" rx="4" fill="url(#bar)">
+        <animate attributeName="width" from="0" to="405" dur="1.1s" begin="0.00s" calcMode="spline" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </rect>
+      <text x="684" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#a1a1aa">TypeScript · Python · Django · REST</text>
+    </g>
+    <g>
+      <text x="28" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">Datos &amp; BI</text>
+      <rect x="206" y="90" width="460" height="8" rx="4" fill="#131620" stroke="#2c3040" stroke-width="1"/>
+      <rect x="206" y="90" width="377" height="8" rx="4" fill="url(#bar)">
+        <animate attributeName="width" from="0" to="377" dur="1.1s" begin="0.12s" calcMode="spline" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </rect>
+      <text x="684" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#a1a1aa">SQL · Modelado · Analítica · KPIs</text>
+    </g>
+    <g>
+      <text x="28" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">Infra &amp; QA</text>
+      <rect x="206" y="120" width="460" height="8" rx="4" fill="#131620" stroke="#2c3040" stroke-width="1"/>
+      <rect x="206" y="120" width="340" height="8" rx="4" fill="url(#bar)">
+        <animate attributeName="width" from="0" to="340" dur="1.1s" begin="0.24s" calcMode="spline" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </rect>
+      <text x="684" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#a1a1aa">Docker · Testing · GitHub · CI/CD</text>
+    </g>
+    <g>
+      <text x="28" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">Mobile &amp; Sistemas</text>
+      <rect x="206" y="150" width="460" height="8" rx="4" fill="#131620" stroke="#2c3040" stroke-width="1"/>
+      <rect x="206" y="150" width="285" height="8" rx="4" fill="url(#bar)">
+        <animate attributeName="width" from="0" to="285" dur="1.1s" begin="0.36s" calcMode="spline" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </rect>
+      <text x="684" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#a1a1aa">Kotlin · Flutter · Go · AOSP</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="183" rx="12" stroke="#fbbf24" stroke-opacity="0.20" stroke-width="1"/>
+</svg>

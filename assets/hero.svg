@@ -7,20 +7,20 @@
     </linearGradient>
 
     <radialGradient id="glow-a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(185 58) rotate(22) scale(360 165)">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.07"/>
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="glow-b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 180) rotate(-18) scale(280 130)">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="border-grad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.58"/>
       <stop offset="40%" stop-color="#fbbf24" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#fde68a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0.22"/>
     </linearGradient>
 
     <linearGradient id="name-grad" x1="0" y1="0" x2="430" y2="0" gradientUnits="userSpaceOnUse">
@@ -32,6 +32,12 @@
     <linearGradient id="accent-line" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f59e0b"/>
       <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </linearGradient>
 
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
@@ -52,49 +58,124 @@
     <line x1="0" y1="1" x2="900" y2="1" stroke="url(#border-grad)" stroke-width="1"/>
 
     
-    <g opacity="0.85">
-      <g transform="translate(566, 48)">
-        <path d="M0 -9 L1.8 -1.8 L9 0 L1.8 1.8 L0 9 L-1.8 1.8 L-9 0 L-1.8 -1.8 Z" fill="#f59e0b">
-          <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.1s" repeatCount="indefinite"/>
-        </path>
+    <!-- Falling golden confetti / sparks with smooth horizontal drift -->
+    <g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="420 -10; 398 112; 428.8 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="7.2s" begin="0s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="1.8" fill="#f59e0b" opacity="0">
+          <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.82;1" dur="7.2s" begin="0s" repeatCount="indefinite"/>
+        </circle>
       </g>
-      <g transform="translate(596, 78)">
-        <path d="M0 -5 L1 -1 L5 0 L1 1 L0 5 L-1 1 L-5 0 L-1 -1 Z" fill="#fde68a">
-          <animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.4s" repeatCount="indefinite"/>
-        </path>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="472 -10; 490 112; 464.8 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="8.8s" begin="1.1s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="1.4" fill="#fde68a" opacity="0">
+          <animate attributeName="opacity" values="0;0.62;0.62;0" keyTimes="0;0.15;0.82;1" dur="8.8s" begin="1.1s" repeatCount="indefinite"/>
+        </circle>
       </g>
-      <g transform="translate(534, 88)">
-        <path d="M0 -4 L0.8 -0.8 L4 0 L0.8 0.8 L0 4 L-0.8 0.8 L-4 0 L-0.8 -0.8 Z" fill="#38bdf8">
-          <animate attributeName="opacity" values="0.7;0.2;0.7" dur="2.8s" repeatCount="indefinite"/>
-        </path>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="525 -10; 509 112; 531.4 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="6.6s" begin="2.0s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="2" fill="#38bdf8" opacity="0">
+          <animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.15;0.82;1" dur="6.6s" begin="2.0s" repeatCount="indefinite"/>
+        </circle>
       </g>
-      <circle cx="578" cy="122" r="1.6" fill="#fde68a">
-        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.2s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="548" cy="40" r="1.4" fill="#f59e0b">
-        <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.5s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="872" cy="36" r="1.8" fill="#fde68a">
-        <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.7s" repeatCount="indefinite"/>
-      </circle>
-      <g transform="translate(866, 192)">
-        <path d="M0 -5 L1 -1 L5 0 L1 1 L0 5 L-1 1 L-5 0 L-1 -1 Z" fill="#f59e0b">
-          <animate attributeName="opacity" values="0.8;0.25;0.8" dur="3.2s" repeatCount="indefinite"/>
-        </path>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="562 -10; 576 112; 556.4 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="9.4s" begin="0.5s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="1.3" fill="#fde68a" opacity="0">
+          <animate attributeName="opacity" values="0;0.70;0.70;0" keyTimes="0;0.15;0.82;1" dur="9.4s" begin="0.5s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="598 -10; 578 112; 606 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="7.8s" begin="3.1s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="1.7" fill="#f59e0b" opacity="0">
+          <animate attributeName="opacity" values="0;0.68;0.68;0" keyTimes="0;0.15;0.82;1" dur="7.8s" begin="3.1s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="345 -10; 369 112; 335.4 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="10.0s" begin="1.6s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="1.2" fill="#fde68a" opacity="0">
+          <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="10.0s" begin="1.6s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="874 -10; 856 112; 881.2 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="7.4s" begin="0.8s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="1.8" fill="#f59e0b" opacity="0">
+          <animate attributeName="opacity" values="0;0.72;0.72;0" keyTimes="0;0.15;0.82;1" dur="7.4s" begin="0.8s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="886 -10; 876 112; 890 234" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="9.1s" begin="2.5s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="1.2" fill="#38bdf8" opacity="0">
+          <animate attributeName="opacity" values="0;0.50;0.50;0" keyTimes="0;0.15;0.82;1" dur="9.1s" begin="2.5s" repeatCount="indefinite"/>
+        </circle>
       </g>
     </g>
 
-    <g transform="translate(48, 34)">
-      <rect x="0" y="0" width="227" height="24" rx="4" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.36" stroke-width="1"/>
+    <!-- Minimalist fireworks / starburst rings -->
+    <g transform="translate(566, 52)">
+      <circle r="2" fill="none" stroke="#f59e0b" stroke-width="1.3">
+        <animate attributeName="r" values="2;26;32" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0.25;0" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M0 -9 L1.8 -1.8 L9 0 L1.8 1.8 L0 9 L-1.8 1.8 L-9 0 L-1.8 -1.8 Z" fill="#f59e0b">
+        <animateTransform attributeName="transform" type="scale" values="0.7;1.2;0.7" dur="3.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.95;0.3;0.95" dur="3.1s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <g transform="translate(522, 88)">
+      <circle r="1.5" fill="none" stroke="#38bdf8" stroke-width="1.1">
+        <animate attributeName="r" values="1.5;18;22" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0.2;0" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M0 -5 L1 -1 L5 0 L1 1 L0 5 L-1 1 L-5 0 L-1 -1 Z" fill="#fde68a">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <g transform="translate(866, 192)">
+      <path d="M0 -5 L1 -1 L5 0 L1 1 L0 5 L-1 1 L-5 0 L-1 -1 Z" fill="#f59e0b">
+        <animate attributeName="opacity" values="0.85;0.25;0.85" dur="3.0s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Seasonal / status badge -->
+    <g transform="translate(48, 32)">
+      <rect x="0" y="0" width="227" height="24" rx="4" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.38" stroke-width="1"/>
       <circle cx="13" cy="12" r="3" fill="#f59e0b">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
       </circle>
       <text x="24" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.07em" fill="#fef3c7">AÑO NUEVO 2027 · @SEBA3567</text>
     </g>
 
-    <text x="48" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.035em" fill="url(#name-grad)">Sebastián Muñoz</text>
+    
+    <g transform="translate(48, 72)">
+      <!-- Soft outer glow -->
+      <circle cx="24" cy="24" r="24" fill="#f59e0b" fill-opacity="0.10">
+        <animate attributeName="r" values="22;27;22" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.08;0.18;0.08" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
 
-    <rect x="48" y="126" width="168" height="2" rx="1" fill="url(#accent-line)"/>
+      <!-- Container square with subtle rounded corners -->
+      <rect x="4" y="4" width="40" height="40" rx="10" fill="#0b0e15" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.2"/>
+
+      <!-- Orbiting arc -->
+      <circle cx="24" cy="24" r="23" fill="none" stroke="#fde68a" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="18 128" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="7s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Floating monogram: >_ -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.5; 0 0" dur="3.4s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+        <path d="M15 17.5 L22.5 24 L15 30.5" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="25.5" y="28" width="9" height="2.6" rx="1.2" fill="#fafafa">
+          <animate attributeName="opacity" values="1;0.15;1" dur="1.3s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <text x="110" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.035em" fill="url(#name-grad)">Sebastián Muñoz</text>
+
+    <rect x="110" y="123" width="176" height="2" rx="1" fill="url(#accent-line)"/>
 
     <text x="48" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#a1a1aa">Ingeniero en Informática · Backend, Datos &amp; Calidad de Software</text>
 
@@ -117,7 +198,9 @@
       <line x1="0" y1="28" x2="234" y2="28" stroke="#fbbf24" stroke-opacity="0.08" stroke-width="1"/>
       <circle cx="15" cy="14" r="3" fill="#3f3f46"/>
       <circle cx="26" cy="14" r="3" fill="#3f3f46"/>
-      <circle cx="37" cy="14" r="3" fill="#f59e0b" fill-opacity="0.9"/>
+      <circle cx="37" cy="14" r="3" fill="#f59e0b" fill-opacity="0.9">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
       <text x="220" y="17.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#d4a34a">profile.ts</text>
 
       <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
@@ -139,6 +222,11 @@
         <text x="16" y="134" fill="#d4a34a">};</text>
       </g>
     </g>
+
+    <!-- Bottom animated shimmer hairline -->
+    <rect x="-220" y="218" width="220" height="2" fill="url(#shimmer)">
+      <animate attributeName="x" values="-220;940" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
   <rect x="0.5" y="0.5" width="899" height="219" rx="16" stroke="url(#border-grad)" stroke-width="1"/>

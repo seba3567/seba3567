@@ -8,7 +8,7 @@ import {
 	resolveDate,
 	resolveTheme,
 } from './resolver.mjs';
-import { buildFooterSvg, buildHeroSvg, escapeXml } from './svg.mjs';
+import { buildFooterSvg, buildHeroSvg, buildStackSvg, escapeXml } from './svg.mjs';
 
 describe('isInDateWindow', () => {
 	it('handles same-year windows inclusively', () => {
@@ -89,13 +89,17 @@ describe('SVG rendering safety', () => {
 		assert.equal(escapeXml('A & B <C> "D"'), 'A &amp; B &lt;C&gt; &quot;D&quot;');
 	});
 
-	it('never leaves unescaped ampersands in hero or footer SVGs', () => {
-		const theme = resolveTheme(resolveDate('2026-12-28'));
-		for (const mode of ['dark', 'light']) {
-			const hero = buildHeroSvg(theme, mode);
-			const footer = buildFooterSvg(theme, mode);
-			assert.doesNotMatch(hero, /&(?!(?:amp|lt|gt|quot|apos);)/);
-			assert.doesNotMatch(footer, /&(?!(?:amp|lt|gt|quot|apos);)/);
+	it('never leaves unescaped ampersands in hero, stack, or footer SVGs', () => {
+		for (const id of ['default', 'halloween', 'christmas', 'newyear']) {
+			const theme = resolveTheme(resolveDate('2026-12-28'), id);
+			for (const mode of ['dark', 'light']) {
+				const hero = buildHeroSvg(theme, mode);
+				const stack = buildStackSvg(theme, mode);
+				const footer = buildFooterSvg(theme, mode);
+				assert.doesNotMatch(hero, /&(?!(?:amp|lt|gt|quot|apos);)/);
+				assert.doesNotMatch(stack, /&(?!(?:amp|lt|gt|quot|apos);)/);
+				assert.doesNotMatch(footer, /&(?!(?:amp|lt|gt|quot|apos);)/);
+			}
 		}
 	});
 });
