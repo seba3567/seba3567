@@ -1,0 +1,57 @@
+name: Update Seasonal Profile Theme
+
+on:
+  schedule:
+    # Runs daily at 00:05 UTC to switch automatically between
+    # default, halloween (Oct 20 - Nov 2), christmas (Dec 1 - Dec 26),
+    # and newyear (Dec 27 - Jan 7).
+    - cron: '5 0 * * *'
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: 'Force a theme (leave empty for auto by date)'
+        required: false
+        type: choice
+        options:
+          - ''
+          - default
+          - halloween
+          - christmas
+          - newyear
+
+permissions:
+  contents: write
+
+jobs:
+  update-theme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate seasonal SVGs
+        env:
+          FORCED_THEME: ${{ inputs.theme }}
+        run: |
+          if [ -n "$FORCED_THEME" ]; then
+            node scripts/update-theme.mjs --theme="$FORCED_THEME"
+          else
+            node scripts/update-theme.mjs
+          fi
+
+      - name: Commit changes if updated
+        run: |
+          if [ -n "$(git status --porcelain assets/ README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/ README.md
+            git commit -m "chore(theme): update seasonal profile assets"
+            git push
+          else
+            echo "Theme assets are already up to date."
+          fi
